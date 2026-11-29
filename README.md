@@ -21,7 +21,7 @@ Three models are used. Each has a 1M-token context window and 128K max output ([
 | Sonnet 5.5 | `claude-sonnet-5-5` | $2 / $10 ([pricing][s-pricing]) | "Well-scoped everyday tasks, fixing bugs, polished documents" ([Sonnet 5.5 announcement][s-sonnet]) | "Opus 5.5 remains clearly stronger at complex, open-ended work" ([same][s-sonnet]); scores lower at `max` than `xhigh` |
 | Haiku 5.5 | `claude-haiku-5-5` | $0.10 / $0.50 for prompts ≤100K, 5x above ([pricing][s-pricing]) | High-volume helper work: fetching, extraction, classification, subagents ([Haiku 5.5 announcement][s-haiku]) | Weak at complex agentic coding: Terminal-Bench 4.0 39.2% vs Sonnet 70.6% ([same][s-haiku]); skips checks at `low` in long prompts ([effort][s-effort]) |
 
-Fable 5.2 (the vendor's ceiling model) is deliberately left out: this layout tops out at Opus 5.5 `xhigh`. See [D13](docs/decisions.md#d13-no-tier-above-principal).
+Fable 5.2 (the vendor's ceiling model) is deliberately left out: this layout tops out at Opus 5.5 `xhigh`. See [D13](docs/decisions.md).
 
 ## Effort: quality vs cost
 
