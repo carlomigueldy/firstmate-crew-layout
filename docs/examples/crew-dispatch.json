@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "when": "Principal Engineer: the brief names the Principal title, or the task is ambiguous investigation or design, work expected to take over 30 minutes, a migration or audit across many files, or a cross-cutting redesign.",
+      "use": { "harness": "claude", "model": "claude-opus-5-5", "effort": "xhigh" },
+      "why": "Opus 5.5 xhigh is the layout's top tier; never raise to max."
+    },
+    {
+      "when": "Staff Engineer: the brief names the Staff title, or the task is a bounded hard problem such as a bug fix in existing code, a plan, a scout with a defined question, or a standalone code review or audit.",
+      "use": { "harness": "claude", "model": "claude-opus-5-5", "effort": "high" },
+      "why": "Bounded hard work and review run at high."
+    },
+    {
+      "when": "Senior Engineer (scoped): the brief names the scoped Senior title, or the task touches a single subsystem with explicit acceptance criteria, such as a doc edit or a bug fix with a clear repro, and is not risky and not a review.",
+      "use": { "harness": "claude", "model": "claude-sonnet-5-5", "effort": "medium" },
+      "why": "Sonnet is cheaper only at medium and below; never low for unattended work."
+    }
+  ],
+  "default": { "harness": "claude", "model": "claude-opus-5-5", "effort": "medium" }
+}
